@@ -1,0 +1,8 @@
+The best residential project in Noida Extension is French Apartments Click Here [frenchapartmentsnoida.co.in](http://www.frenchapartmentsnoida.co.in) ! The project presents 2 & 3 BHK Apartments. This project is being developed by Anthem Infrastructure.
+
+Exactly located at Sector-16B, Noida Extension [frenchapartmentsnoida.co.in/location-map.html](http://www.frenchapartmentsnoida.co.in/location-map.html)
+, the project is an excellent choice for end users and investors. Location is good, excellent connectivity and best modern features make this project one of the best investment opportunities in Noida Extension.
+
+The architecture plan of [French Apartments](http://www.frenchapartmentsnoida.co.in/location-map.html) project is located in Greater Noida (West). Living life dipped with passion and love is the wish of all the potential home buyers. This ultimate residential destination offers High Class Apartments with best specifications. French Apartments are designed by world class designer and architecture.
+
+You will be mesmerized by the grand ambiences, best features and huge green parks. It is one of the best living spaces in Noida Extension thanks to its quality construction materials. This amazing project is the perfect example of best amenities and affordable living. If you are looking for French Apartments construction status & Price List, let us know guys. Our team will give you the complete details. The developer is known for using good quality construction materials at all its projects. The track record of the developer is also strong Affordable Apartment [Tata Value Homes Noida](http://www.tatahome.co.in/tata-value-homes-noida.html). 
